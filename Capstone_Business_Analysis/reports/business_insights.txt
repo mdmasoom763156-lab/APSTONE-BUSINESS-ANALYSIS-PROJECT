@@ -1,0 +1,33 @@
+BUSINESS INSIGHTS
+
+1. The customer churn dataset was successfully cleaned and analyzed.
+
+2. Missing values and duplicate records were checked before analysis.
+
+3. Exploratory Data Analysis (EDA) identified customer behavior patterns.
+
+4. Correlation analysis was performed to identify relationships between numerical variables.
+
+5. Statistical hypothesis testing was conducted to validate assumptions.
+
+6. Linear regression analysis was performed to evaluate relationships between selected variables.
+
+7. Data visualization helped identify trends, distributions, and possible outliers.
+
+BUSINESS RECOMMENDATIONS
+
+• Improve customer retention strategies.
+
+• Focus on customers with higher churn probability.
+
+• Encourage customers to choose long-term contracts.
+
+• Improve customer service quality.
+
+• Monitor important business metrics regularly.
+
+• Use predictive analytics for customer retention.
+
+CONCLUSION
+
+The project demonstrates an end-to-end business analysis workflow including data cleaning, exploratory data analysis, statistical analysis, visualization, and business recommendations.
